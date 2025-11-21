@@ -1,4 +1,4 @@
-Title: Defence System (Observer Pattern Demo)
+Defence System (Observer Pattern Demo)
 
 Technologies: Java, Swing, OOP Concepts.
 
